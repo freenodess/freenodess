@@ -4,27 +4,700 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-  - name: Node_1_185.11_8443
-    server: 185.113.223.183
-    port: 8443
+  - name: Node_1_188.11_443
+    server: 188.114.99.0
+    port: 443
     type: vless
-    uuid: d342d11e-d424-4583-b36e-524ab1f0afa4
+    uuid: e5cc16a6-ea42-46b2-82ae-ad2157e1641b
+    tls: true
+    network: ws
+    ws-opts:
+      path: /sg-melbi
+  - name: Node_2_172.64_2082
+    server: 172.64.150.28
+    port: 2082
+    type: vless
+    uuid: e5cc16a6-ea42-46b2-82ae-ad2157e1641b
+    tls: false
+    network: ws
+    ws-opts:
+      path: /fp
+  - name: Node_3_104.24_443
+    server: 104.24.196.20
+    port: 443
+    type: vless
+    uuid: 53bbdad4-2f4e-45db-8df4-fa491a6a7227
+    tls: true
+    network: ws
+    ws-opts:
+      path: /?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
+  - name: Node_4_45.85._2083
+    server: 45.85.119.120
+    port: 2083
+    type: vless
+    uuid: b36d2e19-d7e6-40e8-c93e-1d7b6bd90241
+    tls: true
+    network: grpc
+  - name: Node_5_199.23_443
+    server: 199.232.78.160
+    port: 443
+    type: trojan
+    password: mitivpn
+    tls: true
+  - name: Node_6_104.18_2087
+    server: 104.18.26.90
+    port: 2087
+    type: vless
+    uuid: dca945d2-6d9b-434f-8754-3626a6a75e21
+    tls: true
+    network: ws
+    ws-opts:
+      path: /
+  - name: Node_7_167.82_443
+    server: 167.82.76.7
+    port: 443
+    type: trojan
+    password: MiTIVPN
+    tls: true
+  - name: Node_8_172.11_19999
+    server: 172.111.38.72
+    port: 19999
+    type: ss
+    cipher: aes-256-gcm
+    password: YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0
+  - name: Node_9_45.144_443
+    server: 45.144.112.55
+    port: 443
+    type: vless
+    uuid: d65cc14c-f53f-4fe2-b262-97856601319c
     tls: false
     network: tcp
+  - name: Node_10_69.46._443
+    server: 69.46.46.146
+    port: 443
+    type: vless
+    uuid: 10c3b62f-59da-55cb-b24f-2072ecb4348c
+    tls: true
+    network: ws
+    ws-opts:
+      path: /ws/Default
+  - name: Node_11_104.18_2083
+    server: 104.18.33.162
+    port: 2083
+    type: vless
+    uuid: 7327168e-4da6-4104-82ab-d52dd7128c47
+    tls: true
+    network: ws
+    ws-opts:
+      path: /?u=ommkkobot
+  - name: Node_12_141.19_443
+    server: 141.193.213.172
+    port: 443
+    type: trojan
+    password: humanity
+    tls: true
+  - name: Node_13_169.40_443
+    server: 169.40.42.231
+    port: 443
+    type: vless
+    uuid: d65cc14c-f53f-4fe2-b262-97856601319c
+    tls: false
+    network: tcp
+  - name: Node_14_45.86._19999
+    server: 45.86.51.18
+    port: 19999
+    type: ss
+    cipher: aes-256-gcm
+    password: YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0%3D
+  - name: Node_15_104.16_443
+    server: 104.16.10.2
+    port: 443
+    type: vless
+    uuid: b8d8a5b0-867f-4491-b4e4-30edc04bb10e
+    tls: true
+    network: ws
+    ws-opts:
+      path: /
+  - name: Node_16_66.163_443
+    server: 66.163.113.9
+    port: 443
+    type: vless
+    uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+    tls: true
+    network: tcp
+  - name: Node_17_207.24_443
+    server: 207.244.243.12
+    port: 443
+    type: vless
+    uuid: a33f9fb8-51bb-46d0-8d3a-6b54fdc15943
+    tls: false
+    network: tcp
+  - name: Node_18_176.12_443
+    server: 176.126.122.121
+    port: 443
+    type: vless
+    uuid: a929e41a-bef4-4b67-a647-f2070ead53a7
+    tls: false
+    network: tcp
+  - name: Node_19_38.121_19999
+    server: 38.121.43.225
+    port: 19999
+    type: ss
+    cipher: aes-256-gcm
+    password: YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0%3D
+  - name: Node_20_192.25_443
+    server: 192.255.149.219
+    port: 443
+    type: vless
+    uuid: 9346a2f7-193d-4a9f-a64a-2386f530068e
+    tls: false
+    network: tcp
+  - name: Node_21_192.25_443
+    server: 192.255.149.219
+    port: 443
+    type: vless
+    uuid: 9346a2f7-193d-4a9f-a64a-2386f530068e
+    tls: false
+    network: tcp
+  - name: Node_22_143.24_443
+    server: 143.246.211.240
+    port: 443
+    type: vless
+    uuid: 11512726-b692-406f-ab49-7b28f44a8294
+    tls: false
+    network: xhttp
+  - name: Node_23_57.129_8080
+    server: 57.129.138.142
+    port: 8080
+    type: ss
+    cipher: aes-256-gcm
+    password: Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTozdHJoYXd4eXRleDZnajkz
+  - name: Node_24_45.154_443
+    server: 45.154.96.24
+    port: 443
+    type: vless
+    uuid: 5f06d628-56ac-49d0-ad60-99f185796a19
+    tls: false
+    network: tcp
+  - name: Node_25_94.241_443
+    server: 94.241.172.107
+    port: 443
+    type: vless
+    uuid: 4777d90d-265b-4927-a0d1-63f36ed1421c
+    tls: true
+    network: xhttp
+  - name: Node_26_9.247._443
+    server: 9.247.23.209
+    port: 443
+    type: vless
+    uuid: b9bfa54d-bc44-4592-a6d6-89a9665d286f
+    tls: false
+    network: tcp
+  - name: Node_27_196.24_8443
+    server: 196.240.125.14
+    port: 8443
+    type: vless
+    uuid: d681bcb3-19d0-42f1-abd2-e5fbbffe5839
+    tls: true
+    network: tcp
+  - name: Node_28_195.25_443
+    server: 195.252.179.1
+    port: 443
+    type: vless
+    uuid: c5f7af63-f0f3-0004-a48d-d5e957db6b22
+    tls: false
+    network: tcp
+  - name: Node_29_51.158_23576
+    server: 51.158.206.29
+    port: 23576
+    type: vless
+    uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+    tls: false
+    network: tcp
+  - name: Node_30_167.17_19999
+    server: 167.17.64.22
+    port: 19999
+    type: ss
+    cipher: aes-256-gcm
+    password: YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0%3D
+  - name: Node_31_37.16._8443
+    server: 37.16.74.45
+    port: 8443
+    type: vless
+    uuid: b58564f3-bcc4-4af9-8a47-7ad8039cba93
+    tls: false
+    network: xhttp
+  - name: Node_32_201.8._443
+    server: 201.8.71.251
+    port: 443
+    type: vless
+    uuid: 26843758-24de-4f76-b5d0-624038e353c4
+    tls: false
+    network: tcp
+  - name: Node_33_83.136_20302
+    server: 83.136.209.155
+    port: 20302
+    type: vless
+    uuid: ae1c12b0-df98-5f76-9adc-bd3380a3dbbd
+    tls: false
+    network: tcp
+  - name: Node_34_185.12_443
+    server: 185.121.179.122
+    port: 443
+    type: vless
+    uuid: 63c5f8b3-3d3d-46a9-ae1f-58635cdaf891
+    tls: false
+    network: tcp
+  - name: Node_35_45.145_443
+    server: 45.145.56.134
+    port: 443
+    type: vless
+    uuid: 881ae950-6a86-491e-aa90-7087d243637c
+    tls: true
+    network: grpc
+  - name: Node_36_sam.my_2083
+    server: sam.my.id
+    port: 2083
+    type: vless
+    uuid: 60637790-bcdc-4b2e-bdba-1843c5b4ca2f
+    tls: true
+    network: ws
+    ws-opts:
+      path: /cdn
+  - name: Node_37_82.38._8080
+    server: 82.38.31.179
+    port: 8080
+    type: ss
+    cipher: aes-256-gcm
+    password: Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR
+  - name: Node_38_82.38._8080
+    server: 82.38.31.178
+    port: 8080
+    type: ss
+    cipher: aes-256-gcm
+    password: Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR
+  - name: Node_39_82.38._8080
+    server: 82.38.31.218
+    port: 8080
+    type: ss
+    cipher: aes-256-gcm
+    password: Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR
+  - name: Node_40_193.29_8080
+    server: 193.29.139.212
+    port: 8080
+    type: ss
+    cipher: aes-256-gcm
+    password: Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpRQ1hEeHVEbFRUTUQ3anRnSFVqSW9q
+  - name: Node_41_82.38._443
+    server: 82.38.31.162
+    port: 443
+    type: ss
+    cipher: aes-256-gcm
+    password: Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB
+  - name: Node_42_51.158_23576
+    server: 51.158.206.26
+    port: 23576
+    type: vless
+    uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+    tls: false
+    network: tcp
+  - name: Node_43_82.38._8080
+    server: 82.38.31.193
+    port: 8080
+    type: ss
+    cipher: aes-256-gcm
+    password: Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR
+  - name: Node_44_51.158_23576
+    server: 51.158.206.34
+    port: 23576
+    type: vless
+    uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+    tls: false
+    network: tcp
+  - name: Node_45_83.136_443
+    server: 83.136.209.155
+    port: 443
+    type: vless
+    uuid: ae1c12b0-df98-5f76-9adc-bd3380a3dbbd
+    tls: false
+    network: tcp
+  - name: Node_46_82.38._8080
+    server: 82.38.31.66
+    port: 8080
+    type: ss
+    cipher: aes-256-gcm
+    password: Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB
+  - name: Node_47_wallwe_443
+    server: wallweb-46a4.acq.lat
+    port: 443
+    type: vless
+    uuid: 46a4e674-653f-42eb-b405-9f6b08d4ff72
+    tls: true
+    network: ws
+    ws-opts:
+      path: /vless
+  - name: Node_48_193.3._443
+    server: 193.3.189.14
+    port: 443
+    type: vless
+    uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
+    tls: false
+    network: tcp
+  - name: Node_49_178.17_10444
+    server: 178.172.227.124
+    port: 10444
+    type: vless
+    uuid: 1af36694-b548-4b18-89a0-bc076eab4ed7
+    tls: false
+    network: tcp
+  - name: Node_50_78.159_445
+    server: 78.159.240.11
+    port: 445
+    type: vless
+    uuid: 37af0181-5598-4aad-a040-d926bcb65757
+    tls: false
+    network: grpc
+  - name: Node_51_109.24_11471
+    server: 109.248.148.141
+    port: 11471
+    type: ss
+    cipher: aes-256-gcm
+    password: YWVzLTEyOC1nY206RUUyVldlS29oSXdUeDZIR09vMVgycDFqak5BVWZSV1M%3D
+  - name: Node_52_fr-fre_443
+    server: fr-free.fastestrelay.com
+    port: 443
+    type: vless
+    uuid: 364D2D52-E61E-4E52-80EC-2BC6BDF15349
+    tls: true
+    network: ws
+    ws-opts:
+      path: /700gvl
+  - name: Node_53_185.86_10455
+    server: 185.86.145.55
+    port: 10455
+    type: vless
+    uuid: e3c3b722-1264-4cdc-a97c-b0a1bb73cd67
+    tls: false
+    network: xhttp
+  - name: Node_54_31.76._443
+    server: 31.76.91.98
+    port: 443
+    type: vless
+    uuid: 7072eeba-94fd-4fb3-92f2-a4506dd84cd8
+    tls: false
+    network: tcp
+  - name: Node_55_fr-fre_443
+    server: fr-free.fastestrelay.com
+    port: 443
+    type: vless
+    uuid: 364D2D52-E61E-4E52-80EC-2BC6BDF15349
+    tls: true
+    network: ws
+    ws-opts:
+      path: /700gvl
+  - name: Node_56_trn14._443
+    server: trn14.mobileemdad.top
+    port: 443
+    type: vless
+    uuid: 16097118-9bef-42be-960c-dcd94f8a5826
+    tls: false
+    network: tcp
+  - name: Node_57_ipfast_443
+    server: ipfast.kingmna.com
+    port: 443
+    type: trojan
+    password: lDU6Jpl4nSXA-x4sWmb1LQ
+    tls: true
+  - name: Node_58_149.88_19999
+    server: 149.88.106.74
+    port: 19999
+    type: ss
+    cipher: aes-256-gcm
+    password: YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0
+  - name: Node_59_edge.b_443
+    server: edge.bookmai.com
+    port: 443
+    type: vless
+    uuid: b9bfa54d-bc44-4592-a6d6-89a9665d286f
+    tls: false
+    network: tcp
+  - name: Node_60_uyt24-_49673
+    server: uyt24-k2.miniseries.ir
+    port: 49673
+    type: vless
+    uuid: 39397ce8-51f5-4780-957f-942b4dfd75f7
+    tls: false
+    network: tcp
+  - name: Node_61_lt.mem_443
+    server: lt.memepn.com
+    port: 443
+    type: vless
+    uuid: f69e272f-e0e5-4e9d-b180-5be63930cde9
+    tls: false
+    network: tcp
+  - name: Node_62_game.c_2087
+    server: game.celvixo.ir
+    port: 2087
+    type: vless
+    uuid: 4dafabda-33e9-4535-e1c4-fafc98cb0553
+    tls: false
+    network: ws
+    ws-opts:
+      path: /
+  - name: Node_63_wwww.q_443
+    server: wwww.qarvian.ir
+    port: 443
+    type: vless
+    uuid: 153900df-5824-4b55-98c4-418c5baea523
+    tls: true
+    network: ws
+    ws-opts:
+      path: /
+  - name: Node_64_tr.sub_8443
+    server: tr.subscriptionservice.ir
+    port: 8443
+    type: vless
+    uuid: 3e45751e-f658-4de4-a2da-66a2f0f18cee
+    tls: false
+    network: tcp
+  - name: Node_65_ee.sub_443
+    server: ee.subv.ru
+    port: 443
+    type: vless
+    uuid: 90157e25-cee1-4217-921e-91f300bc1a24
+    tls: false
+    network: tcp
+  - name: Node_66_fr-fre_443
+    server: fr-free.fastestrelay.com
+    port: 443
+    type: vless
+    uuid: 364D2D52-E61E-4E52-80EC-2BC6BDF15349
+    tls: false
+    network: tcp
+  - name: Node_67_ipfast_443
+    server: ipfast.kingmna.com
+    port: 443
+    type: vless
+    uuid: 4fe4a4ad-0150-44da-91ca-8a804163726a
+    tls: true
+    network: ws
+    ws-opts:
+      path: /?Telegram---@iranping24---@iranping24---@iranping24---@iranping24---@iranping24---@iranping24---@iranping24/
+  - name: Node_68_coughe_443
+    server: coughed-gongs.freevideochats.org
+    port: 443
+    type: vless
+    uuid: 3ad6313b-b7e2-47f3-86ab-a994307cc482
+    tls: false
+    network: xhttp
+  - name: Node_69_cdn-am_2052
+    server: cdn-ams.edgeptr.org
+    port: 2052
+    type: vless
+    uuid: d79a9ed8-e7d1-4650-9420-ad87a5714360
+    tls: false
+    network: ws
+    ws-opts:
+      path: /
+  - name: Node_70_fr-fre_443
+    server: fr-free.fastestrelay.com
+    port: 443
+    type: vless
+    uuid: 364D2D52-E61E-4E52-80EC-2BC6BDF15349
+    tls: true
+    network: ws
+    ws-opts:
+      path: /700gvl
+  - name: Node_71_static_443
+    server: static.89.109.98.91.clients.your-server.de
+    port: 443
+    type: vless
+    uuid: 93e81c90-4691-4003-85d1-1f04706f0da3
+    tls: true
+    network: tcp
+  - name: Node_72_k2.clo_443
+    server: k2.cloud--vpn.site
+    port: 443
+    type: vless
+    uuid: 08ffff12-93bb-42eb-8c83-6489644a1d04
+    tls: true
+    network: ws
+    ws-opts:
+      path: /
+  - name: Node_73_static_443
+    server: static.109.102.98.91.clients.your-server.de
+    port: 443
+    type: vless
+    uuid: e5f01957-11af-4fe8-b540-590c6cfb42d8
+    tls: true
+    network: tcp
+  - name: Node_74_demsnp_2087
+    server: demsnp.welnax.ir
+    port: 2087
+    type: vless
+    uuid: 6e19662f-5f17-187a-5675-3d09fd6e2d21
+    tls: true
+    network: xhttp
 proxy-groups:
   - name: 🚀 节点选择
     type: select
     proxies:
       - ♻️ 自动选择
       - DIRECT
-      - Node_1_185.11_8443
+      - Node_1_188.11_443
+      - Node_2_172.64_2082
+      - Node_3_104.24_443
+      - Node_4_45.85._2083
+      - Node_5_199.23_443
+      - Node_6_104.18_2087
+      - Node_7_167.82_443
+      - Node_8_172.11_19999
+      - Node_9_45.144_443
+      - Node_10_69.46._443
+      - Node_11_104.18_2083
+      - Node_12_141.19_443
+      - Node_13_169.40_443
+      - Node_14_45.86._19999
+      - Node_15_104.16_443
+      - Node_16_66.163_443
+      - Node_17_207.24_443
+      - Node_18_176.12_443
+      - Node_19_38.121_19999
+      - Node_20_192.25_443
+      - Node_21_192.25_443
+      - Node_22_143.24_443
+      - Node_23_57.129_8080
+      - Node_24_45.154_443
+      - Node_25_94.241_443
+      - Node_26_9.247._443
+      - Node_27_196.24_8443
+      - Node_28_195.25_443
+      - Node_29_51.158_23576
+      - Node_30_167.17_19999
+      - Node_31_37.16._8443
+      - Node_32_201.8._443
+      - Node_33_83.136_20302
+      - Node_34_185.12_443
+      - Node_35_45.145_443
+      - Node_36_sam.my_2083
+      - Node_37_82.38._8080
+      - Node_38_82.38._8080
+      - Node_39_82.38._8080
+      - Node_40_193.29_8080
+      - Node_41_82.38._443
+      - Node_42_51.158_23576
+      - Node_43_82.38._8080
+      - Node_44_51.158_23576
+      - Node_45_83.136_443
+      - Node_46_82.38._8080
+      - Node_47_wallwe_443
+      - Node_48_193.3._443
+      - Node_49_178.17_10444
+      - Node_50_78.159_445
+      - Node_51_109.24_11471
+      - Node_52_fr-fre_443
+      - Node_53_185.86_10455
+      - Node_54_31.76._443
+      - Node_55_fr-fre_443
+      - Node_56_trn14._443
+      - Node_57_ipfast_443
+      - Node_58_149.88_19999
+      - Node_59_edge.b_443
+      - Node_60_uyt24-_49673
+      - Node_61_lt.mem_443
+      - Node_62_game.c_2087
+      - Node_63_wwww.q_443
+      - Node_64_tr.sub_8443
+      - Node_65_ee.sub_443
+      - Node_66_fr-fre_443
+      - Node_67_ipfast_443
+      - Node_68_coughe_443
+      - Node_69_cdn-am_2052
+      - Node_70_fr-fre_443
+      - Node_71_static_443
+      - Node_72_k2.clo_443
+      - Node_73_static_443
+      - Node_74_demsnp_2087
   - name: ♻️ 自动选择
     type: url-test
     url: http://www.gstatic.com/generate_204
     interval: 300
     tolerance: 50
     proxies:
-      - Node_1_185.11_8443
+      - Node_1_188.11_443
+      - Node_2_172.64_2082
+      - Node_3_104.24_443
+      - Node_4_45.85._2083
+      - Node_5_199.23_443
+      - Node_6_104.18_2087
+      - Node_7_167.82_443
+      - Node_8_172.11_19999
+      - Node_9_45.144_443
+      - Node_10_69.46._443
+      - Node_11_104.18_2083
+      - Node_12_141.19_443
+      - Node_13_169.40_443
+      - Node_14_45.86._19999
+      - Node_15_104.16_443
+      - Node_16_66.163_443
+      - Node_17_207.24_443
+      - Node_18_176.12_443
+      - Node_19_38.121_19999
+      - Node_20_192.25_443
+      - Node_21_192.25_443
+      - Node_22_143.24_443
+      - Node_23_57.129_8080
+      - Node_24_45.154_443
+      - Node_25_94.241_443
+      - Node_26_9.247._443
+      - Node_27_196.24_8443
+      - Node_28_195.25_443
+      - Node_29_51.158_23576
+      - Node_30_167.17_19999
+      - Node_31_37.16._8443
+      - Node_32_201.8._443
+      - Node_33_83.136_20302
+      - Node_34_185.12_443
+      - Node_35_45.145_443
+      - Node_36_sam.my_2083
+      - Node_37_82.38._8080
+      - Node_38_82.38._8080
+      - Node_39_82.38._8080
+      - Node_40_193.29_8080
+      - Node_41_82.38._443
+      - Node_42_51.158_23576
+      - Node_43_82.38._8080
+      - Node_44_51.158_23576
+      - Node_45_83.136_443
+      - Node_46_82.38._8080
+      - Node_47_wallwe_443
+      - Node_48_193.3._443
+      - Node_49_178.17_10444
+      - Node_50_78.159_445
+      - Node_51_109.24_11471
+      - Node_52_fr-fre_443
+      - Node_53_185.86_10455
+      - Node_54_31.76._443
+      - Node_55_fr-fre_443
+      - Node_56_trn14._443
+      - Node_57_ipfast_443
+      - Node_58_149.88_19999
+      - Node_59_edge.b_443
+      - Node_60_uyt24-_49673
+      - Node_61_lt.mem_443
+      - Node_62_game.c_2087
+      - Node_63_wwww.q_443
+      - Node_64_tr.sub_8443
+      - Node_65_ee.sub_443
+      - Node_66_fr-fre_443
+      - Node_67_ipfast_443
+      - Node_68_coughe_443
+      - Node_69_cdn-am_2052
+      - Node_70_fr-fre_443
+      - Node_71_static_443
+      - Node_72_k2.clo_443
+      - Node_73_static_443
+      - Node_74_demsnp_2087
   - name: 🎯 全球直连
     type: select
     proxies:
